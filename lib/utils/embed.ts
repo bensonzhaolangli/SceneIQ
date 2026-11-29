@@ -182,6 +182,6 @@ export const metadataToScene = (
     emotions,
     createdAt: metadata.createdAt?.toString() || 'N/A',
     source: metadata.source?.toString() || '',
-    camera: metadata.camera?.toString() || 'N/AAm',
+    camera: metadata.camera?.toString() || 'N/A',
   };
 };
