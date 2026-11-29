@@ -1,6 +1,16 @@
-import WelcomeKit from '@/app/components/welcome/WelcomeKit'
-import './styles/app.css'
+import React from 'react';
+import { HashRouter as Router, Routes } from 'react-router-dom';
+import './styles/app.css';
+import Layout from './components/Layout';
 
-export default function App() {
-  return <WelcomeKit />
-}
+const App: React.FC = () => {
+  return (
+    <Router>
+      <Layout>
+        <Routes></Routes>
+      </Layout>
+    </Router>
+  );
+};
+
+export default App;
