@@ -1,7 +1,10 @@
 import { BrowserWindow, shell, app } from 'electron';
 import { join } from 'path';
 import appIcon from '@/resources/build/icon.png?asset';
-import { registerResourcesProtocol, registerThumbnailProtocol } from './protocols';
+import {
+  registerResourcesProtocol,
+  registerThumbnailProtocol,
+} from './protocols';
 import { registerWindowHandlers } from '@/lib/conveyor/handlers/window-handler';
 import { registerAppHandlers } from '@/lib/conveyor/handlers/app-handler';
 
@@ -30,7 +33,7 @@ export function createAppWindow(): void {
 
   // Register IPC events for the main window.
   registerWindowHandlers(mainWindow);
-  registerAppHandlers(app);
+  registerAppHandlers(app, mainWindow.webContents);
 
   mainWindow.on('ready-to-show', () => {
     mainWindow.show();
