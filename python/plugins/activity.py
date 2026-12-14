@@ -29,7 +29,7 @@ class ActivityPlugin(AnalyzerPlugin):
         """No setup required for this plugin."""
 
     def analyze_frame(
-        self, frame: np.ndarray, frame_analysis: dict[str, Any]
+        self, frame: np.ndarray, frame_analysis: dict[str, Any], video_path: str
     ) -> dict[str, Any]:
         """This plugin does not analyze individual frames."""
         return frame_analysis
