@@ -7,7 +7,7 @@ export interface Face {
 export interface DetectedObject {
   label: string;
   confidence: number;
-  box: [number, number, number, number]; 
+  box: [number, number, number, number];
 }
 
 export interface FrameAnalysis {
@@ -58,4 +58,10 @@ export interface Analysis {
   face_recognition_summary: FaceRecognitionSummary;
   frame_analysis: FrameAnalysis[];
   summary: AnalysisSummary;
+}
+
+export interface AnalysisProgress {
+  plugin: string;
+  progress: number;
+  message: string;
 }
